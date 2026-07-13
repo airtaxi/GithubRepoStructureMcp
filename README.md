@@ -1,4 +1,4 @@
-# Fetch GitHub repository directory structures from your agent.
+# Help your AI agent understand any GitHub repository at a glance.
 
 [![NuGet](https://img.shields.io/nuget/v/github-repo-structure-mcp.svg)](https://www.nuget.org/packages/github-repo-structure-mcp)
 [![NuGet downloads](https://img.shields.io/nuget/dt/github-repo-structure-mcp.svg)](https://www.nuget.org/packages/github-repo-structure-mcp)
@@ -7,7 +7,9 @@
 
 🌐 English | [한국어](README.ko.md)
 
-github-repo-structure-mcp is a .NET global tool that fetches GitHub repository directory structures via the git/trees API and exposes them through a stdio MCP server. Local coding agents can call it to get a zread-style tree view of any GitHub repository, including private repos with a Personal Access Token.
+**github-repo-structure-mcp** is a .NET global tool that fetches GitHub repository directory structures via the git/trees API and exposes them through a stdio MCP server. It helps AI coding agents quickly grasp the layout of any repository — where the source lives, what the test folders look like, how deep the module tree goes — without cloning or browsing the web UI. A single API call returns the full recursive tree, rendered as an indented `tree`-style string that is easy for both humans and agents to scan.
+
+Supports private repositories with a GitHub Personal Access Token.
 
 ## Highlights
 
@@ -15,7 +17,7 @@ github-repo-structure-mcp is a .NET global tool that fetches GitHub repository d
 - Register or remove the server with supported provider CLIs using `mcp-install`, `mcp-remove`, or `mcp-uninstall`.
 - Edit arbitrary `mcp.json` files directly for providers that do not have a built-in installer command.
 - Support for private repositories via GitHub Personal Access Token (interactive prompt, `--token` option, or `GITHUB_PERSONAL_ACCESS_TOKEN` env var).
-- Output a zread-style tree string with `├──` and `└──` connectors, with configurable depth.
+- Output a `tree`-style string with `├──` and `└──` connectors, with configurable depth.
 
 ## Install
 
@@ -113,7 +115,7 @@ The config editor accepts JSON comments and trailing commas when reading. It wri
 
 ## MCP Tools
 
-- `get_repo_structure`: Fetches a GitHub repository directory structure as a zread-style tree string.
+- `get_repo_structure`: Fetches a GitHub repository directory structure as a `tree`-style string.
 
 Parameters:
 

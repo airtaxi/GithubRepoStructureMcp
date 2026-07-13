@@ -1,4 +1,4 @@
-# 에이전트에서 GitHub 레포지터리 디렉터리 구조를 가져오세요.
+# AI 에이전트가 GitHub 레포지터리 구조를 한눈에 파악하세요.
 
 [![NuGet](https://img.shields.io/nuget/v/github-repo-structure-mcp.svg)](https://www.nuget.org/packages/github-repo-structure-mcp)
 [![NuGet downloads](https://img.shields.io/nuget/dt/github-repo-structure-mcp.svg)](https://www.nuget.org/packages/github-repo-structure-mcp)
@@ -7,7 +7,9 @@
 
 🌐 [English](README.md) | 한국어
 
-github-repo-structure-mcp는 GitHub git/trees API를 통해 레포지터리 디렉터리 구조를 가져와 stdio MCP 서버로 노출하는 .NET 글로벌 도구입니다. 로컬 코딩 에이전트가 zread 스타일의 트리 뷰로 GitHub 레포지터리 구조를 확인할 수 있으며, Personal Access Token으로 private 레포지터리도 접근할 수 있습니다.
+**github-repo-structure-mcp**는 GitHub git/trees API를 통해 레포지터리 디렉터리 구조를 가져와 stdio MCP 서버로 노출하는 .NET 글로벌 도구입니다. AI 코딩 에이전트가 어떤 레포지터리든 빠르게 파악할 수 있도록 도와줍니다 — 소스가 어디 있는지, 테스트 폴더 구조는 어떤지, 모듈 트리가 얼마나 깊은지를 클론하거나 웹 UI를 둘러볼 필요 없이 한 번의 API 호출로 확인할 수 있습니다. 전체 재귀 트리를 들여쓰기 `tree` 스타일 문자열로 렌더링하여 사람과 에이전트 모두 빠르게 훑어볼 수 있습니다.
+
+GitHub Personal Access Token으로 private 레포지터리도 지원합니다.
 
 ## 주요 기능
 
@@ -15,7 +17,7 @@ github-repo-structure-mcp는 GitHub git/trees API를 통해 레포지터리 디�
 - `mcp-install`, `mcp-remove`, `mcp-uninstall` 명령으로 지원 provider에 MCP 서버를 등록하거나 제거합니다.
 - provider 설치 명령이 없는 환경을 위해 임의의 `mcp.json` 파일을 직접 편집할 수 있습니다.
 - GitHub Personal Access Token으로 private 레포지터리 접근 및 API 레이트 리밋 증가를 지원합니다 (인터랙티브 프롬프트, `--token` 옵션, `GITHUB_PERSONAL_ACCESS_TOKEN` 환경변수).
-- `├──`, `└──` 커넥터를 사용하는 zread 스타일 트리 문자열 출력, 깊이 설정 가능.
+- `├──`, `└──` 커넥터를 사용하는 `tree` 스타일 트리 문자열 출력, 깊이 설정 가능.
 
 ## 설치
 
@@ -113,7 +115,7 @@ github-repo-structure-mcp mcp-install --config "C:\path\to\mcp.json"
 
 ## MCP 도구
 
-- `get_repo_structure`: GitHub 레포지터리 디렉터리 구조를 zread 스타일 트리 문자열로 가져옵니다.
+- `get_repo_structure`: GitHub 레포지터리 디렉터리 구조를 `tree` 스타일 트리 문자열로 가져옵니다.
 
 파라미터:
 
