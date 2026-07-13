@@ -1,4 +1,4 @@
-# AI 에이전트가 GitHub 리포지토리 구조를 한눈에 파악하도록 하세요.
+# AI 에이전트를 위한 GitHub 리포지토리 구조 뷰어
 
 [![NuGet](https://img.shields.io/nuget/v/github-repo-structure-mcp.svg)](https://www.nuget.org/packages/github-repo-structure-mcp)
 [![NuGet downloads](https://img.shields.io/nuget/dt/github-repo-structure-mcp.svg)](https://www.nuget.org/packages/github-repo-structure-mcp)
