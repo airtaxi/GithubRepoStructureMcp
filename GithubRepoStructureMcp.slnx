@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GithubRepoStructureMcp/GithubRepoStructureMcp.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/GithubRepoStructureMcp.Tests/GithubRepoStructureMcp.Tests.csproj" />
+  </Folder>
+</Solution>
