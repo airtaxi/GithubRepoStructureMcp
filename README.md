@@ -7,7 +7,7 @@
 
 🌐 English | [한국어](README.ko.md)
 
-**github-repo-structure-mcp** is a .NET global tool that fetches GitHub repository directory structures via the git/trees API and exposes them through a stdio MCP server. It helps AI coding agents quickly grasp the layout of any repository — where the source lives, what the test folders look like, how deep the module tree goes — without cloning or browsing the web UI. A single API call returns the full recursive tree, rendered as an indented `tree`-style string that is easy for both humans and agents to scan.
+**github-repo-structure-mcp** is a .NET global tool that fetches GitHub repository directory structures via the git/trees API and exposes them through a stdio MCP server. It lets AI coding agents see the layout of a repository without cloning it or browsing the web UI. A single API call returns the full recursive tree, rendered as an indented `tree`-style string.
 
 Supports private repositories with a GitHub Personal Access Token.
 

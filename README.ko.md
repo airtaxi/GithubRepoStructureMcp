@@ -68,7 +68,7 @@ private 리포지토리에 접근하거나 API 호출 제한을 늘리려면 [Gi
 2. `GITHUB_PERSONAL_ACCESS_TOKEN` 환경변수
 3. 대화형 입력 (`mcp-install` 실행 시에만)
 
-`mcp-install` 시 토큰을 제공하면 서비스 제공자 설정에 환경변수로 주입되어, MCP 서버가 실행될 때 자동으로 읽어옵니다.
+`mcp-install` 시 토큰을 제공하면 서비스 제공자 설정에 환경변수로 주입되어 MCP 서버가 실행될 때 자동으로 읽어옵니다.
 
 ```powershell
 github-repo-structure-mcp mcp-install --provider codex --token ghp_xxxxxxxxxxxx
@@ -111,7 +111,7 @@ github-repo-structure-mcp mcp-install --config "C:\path\to\mcp.json"
 }
 ```
 
-설정 편집기는 읽을 때 JSON 주석과 후행 쉼표를 허용합니다. 저장할 때는 표준 JSON 형식으로 정규화하며, 기존 설정 파일을 수정하기 전에 `.bak` 백업 파일을 생성합니다.
+설정 편집기는 읽을 때 JSON 주석과 후행 쉼표를 허용합니다. 저장할 때는 표준 JSON 형식으로 정규화하며 기존 설정 파일을 수정하기 전에 `.bak` 백업 파일을 생성합니다.
 
 ## MCP 도구
 
